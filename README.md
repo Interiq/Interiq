@@ -1,16 +1,30 @@
-## Hi there 👋
+# Interiq — Python Developer & AI Automation Specialist
 
-<!--
-**Interiq/Interiq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interiq is a technical freelance profile focused on Python development, AI automation, AI agents, chatbots, API integrations and business process automation.
 
-Here are some ideas to get you started:
+I build custom scripts, automation workflows, OpenAI-based assistants, n8n/Zapier/Make scenarios, CRM/ERP integrations, web tools, web scraping solutions and data-processing systems for businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Services
+
+- Python scripts and backend automation
+- AI agents and OpenAI API integrations
+- AI chatbots for websites and business processes
+- n8n, Zapier and Make automation workflows
+- REST API integrations
+- CRM, ERP and WooCommerce integrations
+- Web scraping and data processing
+- SEO automation and content automation
+- Custom web tools and dashboards
+
+## Technologies
+
+Python, JavaScript, OpenAI API, ChatGPT, AI Agents, n8n, Zapier, Make, REST APIs, WooCommerce, WordPress, CRM, ERP, web scraping, data processing, automation.
+
+## Focus Areas
+
+Interiq helps businesses automate repetitive tasks, connect systems, process data and build AI-powered tools using Python, APIs and automation platforms.
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/interiq-interiq-229a09381/
+GitHub: https://github.com/Interiq
